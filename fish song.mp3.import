@@ -1,0 +1,15 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+path="res://.import/fish song.mp3-1072faf40df12e89c13b4e6fa67ff667.mp3str"
+
+[deps]
+
+source_file="res://fish song.mp3"
+dest_files=[ "res://.import/fish song.mp3-1072faf40df12e89c13b4e6fa67ff667.mp3str" ]
+
+[params]
+
+loop=true
+loop_offset=0
